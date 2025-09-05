@@ -1,0 +1,230 @@
+# MIDI CC Controller - .gitignore
+
+# ===========================================
+# Compiled binaries and executables
+# ===========================================
+# Linux executable
+bin/mccc
+
+# Windows executables
+bin/mccc.exe
+bin/mccc-static.exe
+
+# ===========================================
+# Build artifacts and temporary files
+# ===========================================
+# Object files
+*.o
+*.obj
+
+# Dependency files
+*.d
+
+# Compiled Dynamic libraries
+*.so
+*.so.*
+*.dylib
+*.dll
+
+# Compiled Static libraries
+*.a
+*.lib
+
+# Executables
+*.exe
+*.out
+*.app
+
+# ===========================================
+# Distribution packages
+# ===========================================
+# Distribution folder and ZIP files
+dist/
+*.zip
+*.tar.gz
+*.tar.bz2
+
+# ===========================================
+# Development environment files
+# ===========================================
+# Visual Studio Code
+.vscode/
+*.code-workspace
+
+# Vim
+*.swp
+*.swo
+*~
+
+# Emacs
+*~
+\#*\#
+.\#*
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# JetBrains IDEs (CLion, etc.)
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# ===========================================
+# Operating System files
+# ===========================================
+# macOS
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Linux
+*~
+.directory
+
+# ===========================================
+# Logs and temporary files
+# ===========================================
+# Log files
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.backup
+
+# Core dumps
+core
+core.*
+
+# ===========================================
+# Build system files
+# ===========================================
+# CMake
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+Makefile
+*.cmake
+
+# Autotools
+.deps/
+.libs/
+*.la
+*.lo
+autom4te.cache/
+config.h
+config.log
+config.status
+configure
+Makefile.in
+aclocal.m4
+
+# ===========================================
+# Package manager files
+# ===========================================
+# Conan
+conanfile.txt.user
+conaninfo.txt
+conanbuildinfo.*
+
+# vcpkg
+vcpkg_installed/
+
+# ===========================================
+# Documentation build files
+# ===========================================
+# Doxygen
+html/
+latex/
+man/
+rtf/
+
+# ===========================================
+# User-specific configuration files
+# ===========================================
+# Custom user configurations (keep examples)
+# You may want to ignore user-specific presets
+# but keep the examples in config-files-examples/
+
+# Custom build scripts (if any)
+build-custom.sh
+build-local.sh
+
+# User-specific MIDI device configurations
+# (Uncomment if you want to ignore user configs)
+# *.csv
+# !config-files-examples/**/*.csv
+
+# ===========================================
+# Testing files
+# ===========================================
+# Test binaries
+test/test_*
+tests/test_*
+*_test
+*_tests
+
+# Coverage files
+*.gcov
+*.gcda
+*.gcno
+coverage/
+
+# ===========================================
+# Security and sensitive files
+# ===========================================
+# SSH keys
+*.pem
+*.key
+id_rsa*
+
+# Environment files
+.env
+.env.local
+.env.*.local
+
+# ===========================================
+# Keep these important files
+# ===========================================
+# Ensure these are NOT ignored:
+!README.md
+!LICENSE
+!build.sh
+!build-windows.sh
+!build-windows-static.sh
+!package-windows.sh
+!*.md
+!config-files-examples/
+!config-files-examples/**/*.csv
+!include/
+!src/
+!bin/icons/
+!bin/execute.sh
+!bin/lib/
+
+# ===========================================
+# Project-specific ignores
+# ===========================================
+# Ignore compiled binaries but keep shared libraries for Linux distribution
+!bin/lib/*.so*
+
+# Keep the mccc.png icon but ignore other generated images
+!bin/mccc.png
+!bin/icons/*.png
+
+# Keep configuration examples
+!bin/config-files-examples/
+!bin/config-files-examples/**/*.csv
